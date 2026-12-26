@@ -1,0 +1,5 @@
+## Interface: 30300
+## Title: [61]|cFF00FFFF61敌对聊天屏蔽|r
+## Notes: 屏蔽敌对阵营的聊天发言
+
+61pingbi.lua
